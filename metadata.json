@@ -1,0 +1,5 @@
+{
+  "name": "Copy of 定投收益计算器",
+  "description": "专业的指数基金定投 (DCA) 计算器，利用 Gemini 模拟历史市场数据。",
+  "requestFramePermissions": []
+}
